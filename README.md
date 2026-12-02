@@ -40,4 +40,4 @@
 
 ---
 
-<sub>Generado por un script en Python con la API de GitHub. Última build: 2026-11-30T22:39:27Z.</sub>
+<sub>Generado por un script en Python con la API de GitHub. Última build: 2026-12-02T06:57:54Z.</sub>
