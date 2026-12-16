@@ -31,7 +31,7 @@
 - [simulador-clima](https://github.com/LauraFernandezBatista/simulador-clima) — ⭐ 0 • JavaScript • 
 
 ### 🛠️ Últimos proyectos actualizados
-- [github-portfolio-generator](https://github.com/LauraFernandezBatista/github-portfolio-generator) — actualizado hace 21h
+- [github-portfolio-generator](https://github.com/LauraFernandezBatista/github-portfolio-generator) — actualizado hace 15h
 - [movie-search](https://github.com/LauraFernandezBatista/movie-search) — actualizado hace 9 meses
 - [tienda](https://github.com/LauraFernandezBatista/tienda) — actualizado hace 9 meses
 - [todo-list](https://github.com/LauraFernandezBatista/todo-list) — actualizado hace 9 meses
@@ -40,4 +40,4 @@
 
 ---
 
-<sub>Generado por un script en Python con la API de GitHub. Última build: 2026-12-16T04:21:34Z.</sub>
+<sub>Generado por un script en Python con la API de GitHub. Última build: 2026-12-16T19:29:06Z.</sub>
